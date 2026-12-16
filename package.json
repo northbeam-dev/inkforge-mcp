@@ -1,0 +1,48 @@
+{
+  "name": "inkforge-mcp",
+  "version": "1.0.0",
+  "mcpName": "me.inkforge/inkforge-mcp",
+  "description": "Free, zero-API-key, zero-dependency, read-only MCP server for tattoo body placement sizing and aspect ratios, 300 DPI 1:1 thermal stencil multi-page tiling grids, and cover-up area and ink density pre-checklists.",
+  "type": "module",
+  "main": "./src/index.js",
+  "bin": {
+    "inkforge-mcp": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "tattoo",
+    "tattoo-stencil",
+    "thermal-printer",
+    "phomemo",
+    "spirit-paper",
+    "cover-up-tattoo",
+    "tattoo-sleeve",
+    "300dpi",
+    "inkforge"
+  ],
+  "homepage": "https://www.inkforge.me",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/northbeam-dev/inkforge-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/northbeam-dev/inkforge-mcp/issues"
+  },
+  "author": "Inkforge (https://www.inkforge.me)",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js",
+    "test:e2e": "node scripts/e2e-stdio.js"
+  }
+}

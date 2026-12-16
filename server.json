@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "me.inkforge/inkforge-mcp",
+  "title": "Inkforge Tattoo Stencil, Sizing & Cover-Up MCP",
+  "description": "Free, zero-API-key MCP server for tattoo placement sizing and aspect ratios, 300 DPI 1:1 thermal stencil multi-page tiling grids, and cover-up ink density pre-checklists.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.inkforge.me",
+  "repository": {
+    "url": "https://github.com/northbeam-dev/inkforge-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "inkforge-mcp",
+      "version": "1.0.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
