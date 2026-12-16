@@ -4,6 +4,8 @@
 [![Node.js >= 18](https://img.shields.io/badge/Node.js-%3E%3D18-339933.svg)](https://nodejs.org/)
 [![MCP](https://img.shields.io/badge/MCP-stdio-black.svg)](https://modelcontextprotocol.io/)
 
+[![inkforge-mcp MCP server](https://glama.ai/mcp/servers/northbeam-dev/inkforge-mcp/badges/card.svg)](https://glama.ai/mcp/servers/northbeam-dev/inkforge-mcp)
+
 A lightweight, **free, zero-API-key, zero-dependency, read-only** [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for tattoo artists, studios, and clients planning body placement sizing, 300 DPI Spirit thermal stencils, and tattoo cover-ups.
 
 Built and maintained by [Inkforge](https://www.inkforge.me).
@@ -99,6 +101,10 @@ npm run test:e2e
 - 4-Zone Tattoo Sleeve Planner: [https://www.inkforge.me/tattoo-sleeve-planner](https://www.inkforge.me/tattoo-sleeve-planner)
 - Tattoo Placement Sizing Guide: [https://www.inkforge.me/placement](https://www.inkforge.me/placement)
 - Neck Tattoo Cover-Up Guide: [https://www.inkforge.me/neck-tattoo-cover-up](https://www.inkforge.me/neck-tattoo-cover-up)
+
+## Glama Directory Listing
+
+Browse tools, inspect the Glama quality score, or test this server online with [MCP Inspector](https://glama.ai/mcp/inspector) on the [inkforge-mcp Glama server page](https://glama.ai/mcp/servers/northbeam-dev/inkforge-mcp).
 
 ## License
 
