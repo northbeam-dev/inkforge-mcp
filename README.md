@@ -4,6 +4,8 @@
 [![Node.js >= 18](https://img.shields.io/badge/Node.js-%3E%3D18-339933.svg)](https://nodejs.org/)
 [![MCP](https://img.shields.io/badge/MCP-stdio-black.svg)](https://modelcontextprotocol.io/)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-northbeam-dev-inkforge-mcp-19dbea2c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-northbeam-dev-inkforge-mcp-19dbea2c)
+
 [![inkforge-mcp MCP server](https://glama.ai/mcp/servers/northbeam-dev/inkforge-mcp/badges/card.svg)](https://glama.ai/mcp/servers/northbeam-dev/inkforge-mcp)
 
 A lightweight, **free, zero-API-key, zero-dependency, read-only** [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for tattoo artists, studios, and clients planning body placement sizing, 300 DPI Spirit thermal stencils, and tattoo cover-ups.
